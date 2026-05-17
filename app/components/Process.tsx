@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const containerVariants = {
   hidden: {},
@@ -79,10 +80,12 @@ export default function Process() {
                 className="relative overflow-hidden mb-7"
                 style={{ aspectRatio: "3/4" }}
               >
-                <img
+                <Image
                   src={step.photo}
                   alt={step.alt}
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  className="object-cover"
                 />
               </div>
               <div className="font-serif text-[3rem] leading-none font-light text-verdant-mist mb-4 select-none">

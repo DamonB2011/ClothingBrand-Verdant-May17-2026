@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
+import Image from "next/image";
 
 const SPRING = { type: "spring", stiffness: 300, damping: 20 } as const;
 
@@ -77,10 +78,12 @@ function ProductCard({ product, className }: { product: Product; className?: str
       onMouseLeave={() => setHovered(false)}
     >
       <div className="relative overflow-hidden flex-1 min-h-64 cursor-pointer">
-        <img
+        <Image
           src={product.front}
           alt={product.name}
-          className="absolute inset-0 w-full h-full object-cover"
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          className="object-cover"
         />
         <AnimatePresence>
           {hovered && (
@@ -91,10 +94,12 @@ function ProductCard({ product, className }: { product: Product; className?: str
               exit={{ opacity: 0 }}
               transition={SPRING}
             >
-              <img
+              <Image
                 src={product.back}
                 alt={`${product.name}, alternate view`}
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover"
               />
             </motion.div>
           )}

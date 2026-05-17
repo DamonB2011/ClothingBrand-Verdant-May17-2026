@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import Image from "next/image";
 
 const SPRING = { type: "spring", stiffness: 300, damping: 20 } as const;
 
@@ -24,10 +25,12 @@ export default function SustainabilityReport() {
         style={{ y: bgY }}
         aria-hidden
       >
-        <img
+        <Image
           src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800&q=85"
           alt=""
-          className="w-full h-full object-cover"
+          fill
+          sizes="100vw"
+          className="object-cover"
         />
       </motion.div>
 

@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import Image from "next/image";
 
 const SPRING = { type: "spring", stiffness: 300, damping: 20 } as const;
 
@@ -86,10 +87,13 @@ export default function Hero() {
             className="absolute inset-[-8%]"
             style={{ y: imageY, scale: imageScale }}
           >
-            <img
+            <Image
               src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=85"
               alt="Natural linen fabric, close up"
-              className="w-full h-full object-cover"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover"
+              priority
             />
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-verdant-bg/15 via-transparent to-transparent pointer-events-none" />

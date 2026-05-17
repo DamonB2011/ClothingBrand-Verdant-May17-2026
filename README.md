@@ -12,7 +12,7 @@
 
 ## What It Is
 
-Verdant is a concept landing page for a luxury sustainable clothing brand. The project was a UI exercise focused on light and minimal design, editorial typography, and motion that feels considered rather than decorative. Built with Next.js 14, Framer Motion, and Tailwind CSS. Deployed on Vercel.
+Verdant is a concept landing page for a luxury sustainable clothing brand. The project was a UI exercise focused on light and minimal design (To contrast my Savour project a week ago), editorial typography, and motion that feels considered rather than decorative. Built with Next.js 14, Framer Motion, and Tailwind CSS. Deployed on Vercel.
 
 The brief: premium sustainable fashion. Natural materials, ethical production, built to last a lifetime. The opposite of fast fashion.
 

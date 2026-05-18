@@ -8,41 +8,41 @@
 ![Tailwind](https://img.shields.io/badge/tailwind-3-38BDF8)
 ![TypeScript](https://img.shields.io/badge/typescript-5-3178C6)
 
+**Live site: [clothing-brand-verdant-may17-2026.vercel.app](https://clothing-brand-verdant-may17-2026.vercel.app)**
+
 ---
 
 ## What It Is
 
-Verdant is a concept landing page for a luxury sustainable clothing brand. The project was a UI exercise focused on light and minimal design (To contrast my Savour project a week ago), editorial typography, and motion that feels considered rather than decorative. Built with Next.js 14, Framer Motion, and Tailwind CSS. Deployed on Vercel.
-
-The brief: premium sustainable fashion. Natural materials, ethical production, built to last a lifetime. The opposite of fast fashion.
+Verdant is a concept landing page for a luxury sustainable clothing brand. UI exercise number two, this time light and minimal rather than the dark moody palette from Savour. The brief: natural materials, ethical production, built to last a lifetime. Built with Next.js 14, Framer Motion, and Tailwind CSS. Deployed on Vercel.
 
 ---
 
 ## Design System
 
 **Typography**
-Cormorant Garamond for all display headings. Italic weight contrast for an editorial, fashion-forward feel. Inter for body text to keep reading comfortable. The contrast between the two creates the luxury feel without trying too hard.
+Cormorant Garamond for display headings with italic weight contrast. Inter for body text. The gap between the two carries the fashion feel without overdesigning.
 
 **Color**
-Warm white background rather than pure white. Muted sage green as the primary accent. Warm sand and linen tones as secondary. No pure black anywhere — deep charcoal for text keeps it soft.
+Warm white background, not pure white. Muted sage green as the primary accent. Warm sand and linen as secondary tones. Deep charcoal for text instead of black.
 
 **Motion**
-Spring physics throughout. No linear easing. All scroll reveals use whileInView with once: true. Standard enter recipe: opacity 0 to 1, y 8 to 0, blur 4px to 0. staggerChildren 0.08 on all grid containers. AnimatePresence on mobile menu and card hover reveals.
+Spring physics throughout, no linear easing. Scroll reveals use whileInView with once: true. Enter recipe: opacity 0 to 1, y 8 to 0, blur 4px to 0. staggerChildren 0.08 on grid containers. AnimatePresence on mobile menu and card hover reveals.
 
 ---
 
 ## Sections
 
-- Navbar: fixed, Cormorant logo, 4 links, ghost Shop Now button. useScroll adds backdrop blur at 50px scroll
-- Hero: full viewport, left-aligned italic serif headline, Unsplash linen photo right with parallax via useScroll and useTransform
-- Philosophy: 3-pillar strip with custom SVG icons, hairline dividers, no card borders
-- Featured Collection: asymmetric grid, large card spanning 2 rows, AnimatePresence hover reveals back photo and Add to Bag overlay
-- Impact Numbers: editorial layout, large pull quote left, two stats stacked right. No standard metric grid
-- Process: 4 steps with 3:4 ratio photos above step numbers. Linen, Design, Craft, Yours
-- Testimonials: 3 cards at offset heights, Cormorant italic blockquotes
-- Sustainability Report: full-bleed forest photo with parallax, charcoal overlay, white serif text
-- CTA: centered, two buttons, no competing actions
-- Footer: 4-column with brand blurb and links
+- Navbar: fixed, Cormorant logo, 4 links, ghost Shop Now button. useScroll adds backdrop blur at 50px
+- Hero: full viewport, italic serif headline "Clothing that outlasts trends. Materials that outlast generations." Linen photo right with parallax
+- Philosophy: 3 commitments — Natural Materials, Ethical Production, Lifetime Guarantee. Custom SVG icons, hairline dividers
+- Featured Collection: asymmetric grid with 4 products — Atelier Linen Shirt, Cloud Knit Pullover, Wabi Trousers, Nomad Coat. Hover reveals back photo and Add to Bag overlay
+- Impact Numbers: editorial layout, pull quote "Every purchase plants 3 trees", 84k trees planted and 0% synthetic dyes stacked right
+- Process: 4 steps with photos — Linen, Design, Craft, Yours
+- Testimonials: 3 cards at offset heights, Cormorant italic blockquotes from real-sounding customers
+- Sustainability Report: full-bleed forest photo, charcoal overlay, "In 2024 we planted 84,000 trees, used zero synthetic dyes, and paid every worker 3x the local living wage"
+- CTA: "Wear less. Wear better." centered, two buttons, free shipping callout
+- Footer: 4-column with Shop, Company, Support links and B Corp certification badge
 
 ---
 
@@ -60,13 +60,13 @@ Spring physics throughout. No linear easing. All scroll reveals use whileInView 
 
 ## Deployment
 
-Deployed on Vercel with automatic deploys on every push to main. To deploy your own version, fork the repo, connect to Vercel, set the framework preset to Next.js, and push.
+Deployed on Vercel, auto-deploys on every push to main. To deploy your own version, fork the repo, connect to Vercel, set the framework preset to Next.js, and push.
 
 ---
 
 ## What I Learned
 
-Light and minimal is harder than dark and moody. With a dark palette you can hide a lot behind atmosphere. With warm whites and soft greens everything has to be deliberate. Spacing, type scale, and image choice carry the whole design. The asymmetric product grid was the most interesting layout challenge — getting one card to span two rows while keeping the others proportional took several passes. The parallax on the hero and sustainability report sections also required careful useScroll and useTransform configuration to feel smooth rather than jarring.
+Light and minimal is harder than dark and moody. A dark palette lets atmosphere do a lot of the work. Warm whites force every spacing decision and type scale choice to carry its own weight. The asymmetric product grid took the most iteration — getting one card to span two rows while keeping the rest proportional. The parallax on the hero and sustainability sections needed careful useScroll and useTransform tuning to feel smooth rather than jarring.
 
 ---
 

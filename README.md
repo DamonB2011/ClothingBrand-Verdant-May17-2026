@@ -10,66 +10,56 @@
 
 **Live site: [clothing-brand-verdant-may17-2026.vercel.app](https://clothing-brand-verdant-may17-2026.vercel.app)**
 
----
+---## What It Is
 
-## What It Is
+Verdant: A Luxury Sustainable Clothing Brand - Concept Landing Page. My secondUI project was to explore the use of light colours in this simple website. I went for this light minimal look over the previous dark one for 'Savour', to focus on exploring the natural materials and quality of life the garments would bring to its user.
 
-Verdant is a concept landing page for a luxury sustainable clothing brand. UI exercise number two, this time light and minimal rather than the dark moody palette from Savour. The brief: natural materials, ethical production, built to last a lifetime. Built with Next.js 14, Framer Motion, and Tailwind CSS. Deployed on Vercel.
+They were all built to last a lifetime and designed to feel that way.
+
+Next.js 14, Framer Motion and Tailwind CSS were used to build this landing page, deployed on Vercel.
 
 ---
 
 ## Design System
 
-**Typography**
-Cormorant Garamond for display headings with italic weight contrast. Inter for body text. The gap between the two carries the fashion feel without overdesigning.
+### Typography
 
-**Color**
-Warm white background, not pure white. Muted sage green as the primary accent. Warm sand and linen as secondary tones. Deep charcoal for text instead of black.
+I have used Cormorant Garamond to create a more interested font than just using Inter for the headlines and titles and it balances out the other with a small italics for legibility and depth. I've also given myself an allowance for some extra line height to accommodate for the more condensed font.
 
-**Motion**
-Spring physics throughout, no linear easing. Scroll reveals use whileInView with once: true. Enter recipe: opacity 0 to 1, y 8 to 0, blur 4px to 0. staggerChildren 0.08 on grid containers. AnimatePresence on mobile menu and card hover reveals.
+### Color
+
+The background colours chosen were warm white instead of an actual white. The secondary palette consists of the greens sage, earthy tone in linen and sandy browns which complement each other well. Deep charcoal used for any text rather than an actual black for a more toned down look.
+
+### Motion
+
+The spring physics engine has been applied to all the animations in the project as I have remove linear ease for any of the animations. Scroll reveal uses the 'whileInView' hook with "once: true". Any entrances are animated with an opacity of 0 to 1 and from y=8 to 0 and a small blur effect from 4px to 0.
+
+The 'staggerChildren' animation has been used for the product grid to create a sequenced effect, also at a slight delay of 0.08.
+
+I have used 'AnimatePresence' for the mobile nav and the reveal for the product grid.
 
 ---
 
 ## Sections
 
-- Navbar: fixed, Cormorant logo, 4 links, ghost Shop Now button. useScroll adds backdrop blur at 50px
-- Hero: full viewport, italic serif headline "Clothing that outlasts trends. Materials that outlast generations." Linen photo right with parallax
-- Philosophy: 3 commitments — Natural Materials, Ethical Production, Lifetime Guarantee. Custom SVG icons, hairline dividers
-- Featured Collection: asymmetric grid with 4 products — Atelier Linen Shirt, Cloud Knit Pullover, Wabi Trousers, Nomad Coat. Hover reveals back photo and Add to Bag overlay
-- Impact Numbers: editorial layout, pull quote "Every purchase plants 3 trees", 84k trees planted and 0% synthetic dyes stacked right
-- Process: 4 steps with photos — Linen, Design, Craft, Yours
-- Testimonials: 3 cards at offset heights, Cormorant italic blockquotes from real-sounding customers
-- Sustainability Report: full-bleed forest photo, charcoal overlay, "In 2024 we planted 84,000 trees, used zero synthetic dyes, and paid every worker 3x the local living wage"
-- CTA: "Wear less. Wear better." centered, two buttons, free shipping callout
-- Footer: 4-column with Shop, Company, Support links and B Corp certification badge
+- **Navbar:** StickyheaderwithaCormorantGaramondlogo,linksinatypicalformatandashortbuttonontheright. Thenavbarisaddedbackground-filterandawoodeffectat50px ofscroll.
+- **Hero:** Thisfull-heightsectonexplainsthebrandmessage: "Clothing thatoutlaststrends. Materials thatoutlastgenerations."Thisistwicedemphasisedandtheheroimageexplainseffectivelyhowwebuildthosesolutions. Parallax effect ontheimage.
+- **Philosophy:** Asetoftwocardsfocusingo on ourcommitments : NATURALMATERIALSS,ETHICALPRODUCTION,LIFETIMEGUARANTEE . Theiconiscustomdesignedtoft the brandwitha hairline dividerto add somevisualseparation.
+- **FeaturedCollection:** Averyunusual 2x2grid ofproducts. Theproductscontaina name for theitemsanda brief description. Onhoveron oneoftheproducts, theproduct is shownfrombehindwiththe'Addto Bag'button displayed.
+- **ImpactNumbers:** Attypicalfashionstylethatconsistsofathoughtprovoking quotein theleftandtwo stackednumbersexplaininga factabouttheimpactourbrandhasonnaturein theright.
+- **Process:** A4stepsto illustratehowwecreateourproduct's-FROMSOURCE:TOyou. Wheremajorityofthedetailsremainsecreti - theprocessisexplainedvisuallyviaphoto.
+- **Testimonials:** Aseriesofthreestaggered cards withCormorantGaramonditalicizedblockquoteexplainshow customersfeltaboutthequalityoftheitemsandthe brand.
+- **SustainabilityReport:** Forestimagewithacharcoaloversaythatexplains whatwehavedone. Itiswritteninasimplebuteffectivestyleto conveythe brand's dedication.
+- **CTA:** Acenteredmessage withtwo clearcall-to-actionswhichpromoteimmediate actionandclarifiythe intention ofvisit. Free shippingat thebottomofthesite.
+- **Footer:** Standard footer layout withlinks todifferentsectionsandtheB corp certification.
 
 ---
 
 ## Tech Stack
 
 | Layer | Technology |
-|-------|-----------|
+|--------------|-------------------|
 | Framework | Next.js 14, TypeScript |
 | Styling | Tailwind CSS 3 |
 | Animation | Framer Motion |
-| Fonts | Cormorant Garamond, Inter |
-| Deployment | Vercel |
-
----
-
-## Deployment
-
-Deployed on Vercel, auto-deploys on every push to main. To deploy your own version, fork the repo, connect to Vercel, set the framework preset to Next.js, and push.
-
----
-
-## What I Learned
-
-Light and minimal is harder than dark and moody. A dark palette lets atmosphere do a lot of the work. Warm whites force every spacing decision and type scale choice to carry its own weight. The asymmetric product grid took the most iteration — getting one card to span two rows while keeping the rest proportional. The parallax on the hero and sustainability sections needed careful useScroll and useTransform tuning to feel smooth rather than jarring.
-
----
-
-## About
-
-Built by Youbo (Damon) Bao, a student developer at Ridley College interested in mechanical engineering, aerospace, and building things at the intersection of physics and software.
+| Fonts | Cormorant
